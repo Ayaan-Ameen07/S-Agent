@@ -1,0 +1,21 @@
+{
+  "name": "thoroughbred-inft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ETH Denver 2026 - Decentralized thoroughbred horse racing iNFT platform",
+  "scripts": {
+    "compile": "cd packages/contracts && npm run compile",
+    "test": "cd packages/contracts && npm run test",
+    "deploy": "cd packages/contracts && npm run deploy",
+    "dev": "cd packages/frontend && npm run dev",
+    "agent:test": "node agent/HorseValuationAgent.test.js",
+    "agent:upload-0g": "node agent/uploadTo0G.js",
+    "api": "cd packages/api && npm run start",
+    "agent:set-aimodel": "node agent/setAIModelOnContract.js"
+  },
+  "dependencies": {
+    "@0glabs/0g-ts-sdk": "^0.3.3",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  }
+}
